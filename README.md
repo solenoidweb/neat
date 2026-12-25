@@ -19,3 +19,7 @@ NEAT is a lightweight, browser-based text cleaner designed to make messy text ea
 ## License
 
 MIT License
+
+---
+
+Made by [solenoidweb](https://solenoidweb.neocities.org/)
